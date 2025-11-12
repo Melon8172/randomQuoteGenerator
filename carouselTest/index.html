@@ -25,12 +25,13 @@
         "When we honor individuality, we unlock potential.",
         "Together, we create a place where every child feels seen, supported, and capable.",
       ];
+      // Random number generator to select the index of the quotes array:
       const randNum = Math.random() * quotes.length;
       const roll = Math.floor(randNum);
       let text = "";
-
+      // Puts your selected quote in text:
       text = quotes[roll];
-
+      // Displays your selected quote in the html p tag above:
       document.getElementById("yourQuote").innerHTML = text;
     </script>
   </body>
