@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Displays your text: -->
+    <p>
+      <q><em id="yourQuote"></em></q>
+    </p>
+    <!-- Styles your text: -->
+    <style>
+      p {
+        text-align: center;
+      }
+    </style>
+
+    <script>
+      // Array where you put your quotes you want to cycle through:
+      const quotes = [
+        "Curiosity is the spark that ignites lifelong learning.",
+        "Every child learns differently. Our job is to discover how they learn best.",
+        "When we honor individuality, we unlock potential.",
+        "Together, we create a place where every child feels seen, supported, and capable.",
+      ];
+      const randNum = Math.random() * quotes.length;
+      const roll = Math.floor(randNum);
+      let text = "";
+
+      text = quotes[roll];
+
+      document.getElementById("yourQuote").innerHTML = text;
+    </script>
+  </body>
+</html>
